@@ -32,7 +32,7 @@ Once installed and enabled, you can import Sketchup files (.skp) by:
 
 ## Compatibility
 The latest version of the importer is compatible with:
-- Blender 4.x
+- Blender 5.1
 - Python 3.11
 - Various versions of SketchUp files up to and including version 2025.1
 
@@ -99,4 +99,3 @@ As noted by Peter Kirkham in his August 2022 update:
 2) Rename sketchup.cpython-311-darwin.so to sketchup.so
 
 3) Look the addon in Blender and enable it
-

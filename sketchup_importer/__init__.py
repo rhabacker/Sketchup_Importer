@@ -47,7 +47,7 @@ bl_info = {
     "name": "SketchUp Importer",
     "author": "Martijn Berger, Sanjay Mehta, Arindam Mondal, Peter Kirkham",
     "version": (0, 27, 0),
-    "blender": (3, 2, 0),
+    "blender": (5, 1, 0),
     "description": "Import of native SketchUp (.skp) files",
     "wiki_url": "https://github.com/martijnberger/pyslapi",
     "doc_url": "https://github.com/arindam-m/pyslapi/wiki",
